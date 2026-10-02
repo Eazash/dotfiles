@@ -9,6 +9,8 @@
   home.homeDirectory = lib.mkDefault "/Users/ezra";
   home.stateVersion = "25.11";
 
+  imports = [ ./claude.nix ];
+
   programs.home-manager.enable = true;
 
   home.sessionPath = [
