@@ -92296,6 +92296,8 @@
 	<string>2F97F41F-1138-4769-A876-675D88402F9B</string>
 	<key>DisableWindowSizeSnap</key>
 	<true/>
+	<key>EnableAPIServer</key>
+	<true/>
 	<key>EscapeShellCharsWithBackslash</key>
 	<false/>
 	<key>GlobalKeyMap</key>
