@@ -30,5 +30,13 @@
     loginwindow.LoginwindowText = null;
     screencapture.location = "~/Pictures/Screenshots";
     screensaver.askForPasswordDelay = 10;
+    menuExtraClock.ShowDate = 0;
+    WindowManager.StandardHideDesktopIcons = true;
+    universalaccess.reduceMotion = true;
+    CustomUserPreferences = {
+      NSGlobalDomain = {
+        NSStatusItemSpacing = 4;
+      };
+    };
   };
 }
