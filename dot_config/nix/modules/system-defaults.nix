@@ -13,10 +13,11 @@
         "/Applications/iTerm.app"
         "/Applications/Visual Studio Code.app"
         "/Applications/Spotify.app"
-        "/Applications/Telegram.app"
+        "/System/Applications/Mail.app"
         "/Applications/Linear.app"
         "/Applications/Discord.app"
-        "/System/Applications/Mail.app"
+        "/Applications/Conductor.app"
+        "/Applications/Telegram.app"
         "/System/Applications/Calendar.app"
       ];
     };
