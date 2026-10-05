@@ -88,6 +88,12 @@
       # docker
       dpss = "docker ps --format 'table {{.ID}}\t{{.Names}}\t{{.Status}}\t{{.Ports}}'";
       dpsn = "docker ps --format '{{.Names}}'";
+      # claude (print mode)
+      cldp = "claude -p";
+      cldph = "claude -p --model haiku";
+      cldpc = "claude -p -c";
+      cldps = "claude -p --model sonnet";
+      cldpo = "claude -p --model opus";
     };
     # Runs before compinit / oh-my-zsh sourcing
     initContent =
