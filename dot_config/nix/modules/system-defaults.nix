@@ -1,5 +1,9 @@
 { ... }:
 {
+  system.activationScripts.preActivation.text = ''
+    mkdir -p "$HOME/Pictures/Screenshots"
+  '';
+
   system.defaults = {
     dock = {
       autohide = true;
@@ -23,7 +27,8 @@
     };
     finder.AppleShowAllExtensions = true;
     finder.FXPreferredViewStyle = "clmv";
-    screencapture.location = "~/Pictures/screenshots";
+    loginwindow.LoginwindowText = null;
+    screencapture.location = "~/Pictures/Screenshots";
     screensaver.askForPasswordDelay = 10;
   };
 }
