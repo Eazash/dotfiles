@@ -7,8 +7,7 @@ let
   # mkOutOfStoreSymlink, not `source`, so the skill stays editable in place.
   nixSkill =
     name:
-    config.lib.file.mkOutOfStoreSymlink
-      "${config.home.homeDirectory}/.config/nix/.agents/skills/${name}";
+    config.lib.file.mkOutOfStoreSymlink "${config.home.homeDirectory}/.config/nix/.agents/skills/${name}";
 in
 {
   # Kept in chezmoi as an age-encrypted file so work-specific config stays
