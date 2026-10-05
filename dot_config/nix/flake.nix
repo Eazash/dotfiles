@@ -45,6 +45,24 @@
             enableRosetta = true;
             user = "ezra";
             autoMigrate = true;
+            trust = {
+              taps = [
+                "altinity/clickhouse"
+                "aws/tap"
+                "circleci-public/circleci"
+                "dart-lang/dart"
+                "leoafarias/fvm"
+                "libsql/sqld"
+                "nikitabobko/tap"
+                "sst/tap"
+                "stripe/stripe-cli"
+                "supabase/tap"
+                "tursodatabase/tap"
+                "dimentium/autoraise"
+                "abue-ammar/tinycast"
+                "darrylmorley/whatcable"
+              ];
+            };
           };
         }
         home-manager.darwinModules.home-manager
