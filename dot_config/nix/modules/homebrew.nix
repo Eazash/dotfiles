@@ -10,12 +10,13 @@
       "leoafarias/fvm"
       "libsql/sqld"
       "nikitabobko/tap"
-      "oven-sh/bun"
       "sst/tap"
       "stripe/stripe-cli"
       "supabase/tap"
       "tursodatabase/tap"
       "dimentium/autoraise"
+      "darrylmorley/whatcable"
+      "abue-ammar/tinycast"
     ];
     brews = [
       # Run your GitHub Actions locally
@@ -80,6 +81,8 @@
       "eza"
       # Simple, fast and user-friendly alternative to find
       "fd"
+      # Play, record, convert, and stream select audio and video codecs
+      "ffmpeg"
       # Infamous electronic fortune-cookie generator
       "fortune"
       # Generic library support script
@@ -152,6 +155,8 @@
       "pgformatter"
       # General-purpose scripting language
       "php@8.1"
+      # AI agent toolkit
+      "pi-coding-agent"
       # Execute binaries from Python packages in isolated environments
       "pipx"
       # Python version management
@@ -192,16 +197,32 @@
       "xcodegen"
       # Process YAML, JSON, XML, CSV and properties documents from the CLI
       "yq"
+      # Download videos from YouTube and other sites
+      "yt-dlp"
       # Fish-like fast/unobtrusive autosuggestions for zsh
       "zsh-autosuggestions"
       # Fish shell like syntax highlighting for zsh
       "zsh-syntax-highlighting"
-      # Incredibly fast JavaScript runtime, bundler, transpiler and package manager - all in one.
-      "oven-sh/bun/bun"
       # Supabase CLI
       "supabase/tap/supabase"
+      # Vite Plus, Unified toolchain
+      "vite-plus"
+      # Kimi Code
+      "kimi-code"
     ];
     casks = [
+      # Professional creative suite; photo editor, illustrator, etc
+      {
+        name = "affinity";
+        greedy = true;
+      }
+      # Android SDK platform tools (adb, fastboot)
+      "android-platform-tools"
+      # Official IDE for Android development
+      {
+        name = "android-studio";
+        greedy = true;
+      }
       # Auto switch focus on mouse hover
       "autoraiseapp"
       # Privacy First browser
@@ -214,24 +235,26 @@
         name = "beekeeper-studio";
         greedy = true;
       }
-      # Terminal-based AI coding assistant
+      # OpenAI's official ChatGPT desktop app
       {
-        name = "claude-code";
+        name = "chatgpt";
         greedy = true;
       }
-      # Free app that makes your Internet safer
+      # Claude desktop app
       {
-        name = "cloudflare-warp";
+        name = "claude";
         greedy = true;
       }
-      # OpenAI codex agent
-      {
-        name = "codex";
-        greedy = true;
-      }
-      # Claude code parallelizer
+      # OpenAI's coding agent that runs in your terminal
+      "codex"
+      # Claude Code parallelisation
       {
         name = "conductor";
+        greedy = true;
+      }
+      # AI-powered code editor
+      {
+        name = "cursor";
         greedy = true;
       }
       # Discord is discord
@@ -241,11 +264,20 @@
       }
       # Photography workflow application and raw developer
       "darktable"
+      # Mozilla Firefox web browser
+      {
+        name = "firefox";
+        greedy = true;
+      }
       "font-hack-nerd-font"
       # Free and open-source image editor
       "gimp"
       # Cross-platform Git credential storage for multiple hosting providers
       "git-credential-manager"
+      {
+        name = "google-chrome";
+        greedy = true;
+      }
       # Menu bar application that displays the CPU speed limit due to thermal issues
       "hot"
       # Terminal emulator as alternative to Apple's Terminal app
@@ -253,11 +285,13 @@
         name = "iterm2";
         greedy = true;
       }
-	  # Keyboard keymap customizer
-	  {
-		name = "karabiner-elements";
-		greedy = true;
-	  }
+      # Keyboard keymap customizer
+      {
+        name = "karabiner-elements";
+        greedy = true;
+      }
+      # Open-source keystroke visualiser
+      "keycastr"
       {
         name = "linear";
         greedy = true;
@@ -267,9 +301,16 @@
         name = "lunar";
         greedy = true;
       }
+      # Manual fan control for macs
+      "macs-fan-control"
       # Privacy First VPN
       {
         name = "mullvad-vpn";
+        greedy = true;
+      }
+      # AI usage tracker for Cursor, Claude Code, Codex, Copilot and more
+      {
+        name = "openusage";
         greedy = true;
       }
       # Office Suite
@@ -281,25 +322,52 @@
       }
       # Peer to peer Bitorrent client
       "qbittorrent"
+      # AI meeting notes
+      {
+        name = "granola";
+        greedy = true;
+      }
       # RAW photo processor
       "rawtherapee"
       {
         name = "raycast";
         greedy = true;
       }
+      # Create desktop apps by chatting with AI (requires macOS 26 + arm64)
+      "raycast-glaze"
       # Window management
       {
         name = "rectangle";
+        greedy = true;
+      }
+      # Team communication and collaboration software
+      {
+        name = "slack";
         greedy = true;
       }
       {
         name = "Spotify";
         greedy = true;
       }
+      # Open-source media center
+      {
+        name = "stremio";
+        greedy = true;
+      }
+      # Tiny native launcher, hotkeys, and clipboard history
+      "abue-ammar/tinycast/tinycast"
+      # Opensource Dictation App
+      "typewhisper"
+      # 3D printer slicing software
+      "ultimaker-cura"
       {
         name = "visual-studio-code";
         greedy = true;
       }
+      # Free and open source cross-platform multimedia player
+      "vlc"
+      # Menu bar app for USB-C cable diagnostics
+      "darrylmorley/whatcable/whatcable"
       # # All-in-one office suite
       # "wpsoffice"
     ];
@@ -307,6 +375,7 @@
       "Snap" = 418073146;
       "Telegram" = 747648890;
       "WhatsApp Messenger" = 310633997;
+      "Xcode" = 497799835;
     };
     enableZshIntegration = true;
     onActivation = {
