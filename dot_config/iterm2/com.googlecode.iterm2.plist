@@ -93663,6 +93663,8 @@
 	<true/>
 	<key>RestoreWindowsToSameSpaces</key>
 	<true/>
+	<key>Selection Respects Soft Boundaries</key>
+	<false/>
 	<key>ShowFullScreenTabBar</key>
 	<true/>
 	<key>SoundForEsc</key>
