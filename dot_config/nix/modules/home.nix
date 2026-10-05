@@ -20,7 +20,6 @@
     "/Applications/WezTerm.app/Contents/MacOS"
     "/Users/ezra/.rd/bin"
     # Appends (still before system PATH, but lower relative priority)
-    "$PNPM_HOME"
     "$ANDROID_HOME/emulator"
     "$ANDROID_HOME/platform-tools"
     "/opt/homebrew/opt/php@8.1/bin"
@@ -60,7 +59,6 @@
     sessionVariables = {
       LC_ALL = "en_US.UTF-8";
       LANG = "en_US.UTF-8";
-      PNPM_HOME = "/Users/ezra/Library/pnpm";
       ASDF_DATA_DIR = "/Users/ezra/.asdf";
       ANDROID_HOME = "$HOME/Library/Android/sdk";
       CHEZMOI_HOME = "$HOME/.local/share/chezmoi";

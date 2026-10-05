@@ -159,6 +159,8 @@
       "pi-coding-agent"
       # Execute binaries from Python packages in isolated environments
       "pipx"
+      # Fast, security focused package manager
+      "pnpm"
       # Python version management
       "pyenv"
       # Interpreted, interactive, object-oriented programming language
