@@ -9,9 +9,43 @@
   home.homeDirectory = lib.mkDefault "/Users/ezra";
   home.stateVersion = "25.11";
 
+  programs.home-manager.enable = true;
+
   imports = [ ./claude.nix ];
 
-  programs.home-manager.enable = true;
+  # Improved shell history (magical shell history / sync)
+  programs.atuin = {
+    enable = true;
+    enableZshIntegration = true;
+    # Don't bind the up arrow key; keep native shell up-history behavior.
+    flags = [ "--disable-up-arrow" ];
+    # Config maps to ~/.config/atuin/config.toml. Add settings here as needed,
+    # e.g. sync_address, search_mode, filter_mode. See https://docs.atuin.sh/configuration/config/
+    settings = { };
+  };
+
+  programs.git = {
+    enable = true;
+    settings = {
+      credential = {
+        helper = "/usr/local/share/gcm-core/git-credential-manager";
+      };
+      user = {
+        Name = "Ezra Ashenafi";
+        Email = "eazash22@gmail.com";
+      };
+      alias = {
+        # `git log` with patches shown with difftastic.
+        dl = "-c diff.external=difft log -p --ext-diff";
+
+        # Show the most recent commit with difftastic.
+        ds = "-c diff.external=difft show --ext-diff";
+
+        # `git diff` with difftastic.
+        dft = "-c diff.external=difft diff";
+      };
+    };
+  };
 
   home.sessionPath = [
     # High-priority prepends
