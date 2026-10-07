@@ -12,6 +12,11 @@
 
     treefmt-nix.url = "github:numtide/treefmt-nix";
     treefmt-nix.inputs.nixpkgs.follows = "nixpkgs";
+
+    # Personal agent skills. Pinned in flake.lock; pick up new commits with
+    # `nix flake update skills`, then rebuild.
+    skills.url = "git+ssh://git@github.com/Eazash/skills";
+    skills.flake = false;
   };
 
   outputs =
@@ -22,6 +27,7 @@
       nix-homebrew,
       home-manager,
       treefmt-nix,
+      skills,
     }:
     let
       system = "aarch64-darwin";
