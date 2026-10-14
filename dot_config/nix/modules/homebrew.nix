@@ -397,7 +397,7 @@
     enableZshIntegration = true;
     onActivation = {
       autoUpdate = false;
-      cleanup = "zap";
+      cleanup = "uninstall";
       extraFlags = [
         # Reduce brew bundle verbosity
         "--quiet"
