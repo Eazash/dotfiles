@@ -17,6 +17,7 @@
       "dimentium/autoraise"
       "darrylmorley/whatcable"
       "abue-ammar/tinycast"
+      "aboudjem/tap"
     ];
     brews = [
       # Run your GitHub Actions locally
@@ -129,6 +130,8 @@
       }
       # Control external displays (USB-C/DisplayPort Alt Mode) using DDC/CI on M1 Macs
       "m1ddc"
+      # Sudoless performance monitoring for Apple Silicon processors
+      "macmon"
       # Show markdown documents on text terminals
       "mdcat"
       # Polyglot runtime manager (asdf rust clone)
@@ -259,6 +262,11 @@
         name = "cursor";
         greedy = true;
       }
+      # Switch light/dark mode based on the ambient light sensor
+      {
+        name = "darkmodebuddy";
+        greedy = true;
+      }
       # Discord is discord
       {
         name = "discord";
@@ -342,6 +350,13 @@
         name = "rectangle";
         greedy = true;
       }
+      # Screen recorder and editor
+      {
+        name = "screen-studio";
+        greedy = true;
+      }
+      # Keeps the Mac awake with the lid closed, on battery
+      "aboudjem/tap/sleepless"
       # Team communication and collaboration software
       {
         name = "slack";
