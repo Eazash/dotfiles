@@ -29,7 +29,13 @@ Before dispatch, write a contract containing:
 - Return evidence: changed files, commands and results, unresolved assumptions, remaining limits, and scope/rework observations.
 - Stop conditions: ownership collision, interface change, missing dependency, or discovery that materially expands the assignment. Return the finding and a proposed split or revised contract before expanding; the orchestrator resolves it within the user's authorization or asks when the decision needs the user.
 
-The orchestrator owns integration and shared-file edits. Serialize shared edits and formatters so workers cannot overwrite one another. A worker's completion is evidence for its contract, not for the entire objective.
+The orchestrator owns integration decisions; the assigned integration owner performs shared-file edits. Serialize shared edits and formatters so workers cannot overwrite one another. A worker's completion is evidence for its contract, not for the entire objective.
+
+### Preserve roles through follow-up feedback
+
+Before acting on a follow-up, recover the current role, file ownership, and pending worker from the task record. Review comments and bug reports update the existing assignment; they do not reset ownership. An explicit coordinator-only role takes precedence over general advice to handle small fixes directly. Keep code changes with the implementer unless the user changes the role or the existing contract permits a deliberate ownership transfer. Record any permitted transfer before editing; an unavailable worker is a reason to reassign explicitly, not to silently take over.
+
+Route actionable findings to the existing implementer with the required behavior and return evidence. Use a continuation-capable dispatch when the worker is idle. Keep the correction open through dispatch, worker return, inspection of the changed revision, and the required renewed review. Use the runtime's supported wait/resume mechanism to collect the result; ending a turn with a promise does not arrange continuation. If continuation is unavailable, report the pending owner and that limitation explicitly. A handoff-only request may end at dispatch; a request to resolve findings ends at a verified correction, a real blocker, or a user-owned approval gate. Refresh evidence tied to the corrected revision and identify stale previews before handing the result back.
 
 ## Choose settings and control rework
 

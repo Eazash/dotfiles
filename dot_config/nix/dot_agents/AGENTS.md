@@ -18,4 +18,4 @@ Follow the `adhd-output` skill for every response: read `~/.agents/skills/adhd-o
 
 ## Migrations and delegation
 
-For broad migrations or delegated implementation, read `~/.config/nix/.agents/orchestration.md` before choosing slices or assigning workers.
+For broad migrations or delegated implementation, read `~/.config/nix/.agents/orchestration.md` before choosing slices or assigning workers, and when handling follow-up feedback on that work.
