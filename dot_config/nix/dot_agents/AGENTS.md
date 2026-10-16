@@ -18,4 +18,4 @@ Follow the `adhd-output` skill for every response: read `~/.agents/skills/adhd-o
 
 ## Migrations and delegation
 
-For broad migrations or delegated implementation, read `~/.config/nix/.agents/orchestration.md` before choosing slices or assigning workers, and when handling follow-up feedback on that work.
+For code review, broad migrations, or delegated implementation, read `~/.config/nix/.agents/orchestration.md` before selecting reviewers, choosing slices, or assigning workers, and when handling follow-up feedback. Its reviewer-count policy takes precedence over the `code-review` skill’s parallel-reviewer default.

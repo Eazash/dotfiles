@@ -1,6 +1,6 @@
 # Migrations and delegated implementation
 
-Use this guidance for broad migrations or implementation assigned to workers. Keep ordinary bounded work inline; delegation is optional and remains subject to the user's authorization and the runtime's policies. Follow applicable planning, testing, and review skills without duplicating their procedures.
+Use this guidance for code review, broad migrations, or implementation assigned to workers. Keep ordinary bounded work inline; delegation is optional and remains subject to the user's authorization and the runtime's policies. Follow applicable planning, testing, and review skills without duplicating their procedures.
 
 ## Establish one slice
 
@@ -20,7 +20,7 @@ Mark irrelevant dimensions with a reason. The slice is ready to expand only when
 
 ## Bound each worker
 
-Default to one worker at a time. Use two only when both assignments have independent file ownership and neither depends on the other's unfinished interfaces. Keep delegation one level deep, with fresh contexts and focused source references rather than full-history forks. Workers return dependencies to the orchestrator instead of spawning workers themselves.
+Default to one implementation worker at a time. Use two only with separate file ownership and either independent work or a verified committed parent layer under the stacked-PR contract below. Keep delegation one level deep, with fresh contexts and focused source references rather than full-history forks. Workers return dependencies to the orchestrator instead of spawning workers themselves.
 
 Before dispatch, write a contract containing:
 
@@ -36,6 +36,24 @@ The orchestrator owns integration decisions; the assigned integration owner perf
 Before acting on a follow-up, recover the current role, file ownership, and pending worker from the task record. Review comments and bug reports update the existing assignment; they do not reset ownership. An explicit coordinator-only role takes precedence over general advice to handle small fixes directly. Keep code changes with the implementer unless the user changes the role or the existing contract permits a deliberate ownership transfer. Record any permitted transfer before editing; an unavailable worker is a reason to reassign explicitly, not to silently take over.
 
 Route actionable findings to the existing implementer with the required behavior and return evidence. Use a continuation-capable dispatch when the worker is idle. Keep the correction open through dispatch, worker return, inspection of the changed revision, and the required renewed review. Use the runtime's supported wait/resume mechanism to collect the result; ending a turn with a promise does not arrange continuation. If continuation is unavailable, report the pending owner and that limitation explicitly. A handoff-only request may end at dispatch; a request to resolve findings ends at a verified correction, a real blocker, or a user-owned approval gate. Refresh evidence tied to the corrected revision and identify stale previews before handing the result back.
+
+## Review with one independent agent
+
+Use exactly one reviewer agent by default, independent of the implementer, covering both **Spec and acceptance** and **Standards and correctness**. This policy overrides the `code-review` skill's instructions to spawn parallel Standards and Spec subagents; retain its applicable review criteria and source-discovery steps. If already assigned as the reviewer, perform both passes yourself rather than spawning another reviewer.
+
+Give the reviewer the exact base/head revisions, requirements and acceptance evidence, repository standards, and relevant dependency context. Return separate verdicts for both axes, with actionable findings, requirement gaps, and evidence limits. A pass on one axis cannot cancel a failure or unverified requirement on the other.
+
+Split review only when concrete complexity or a specialist concern justifies separate agents, such as distinct security expertise or independently substantial subsystems. State the reason and nonoverlapping review responsibilities before dispatch; a skill default or the existence of two axes alone is insufficient. Review the stable revision, then target renewed review to corrections and their affected risks; preserve any required approval refresh after changes.
+
+## Stack dependent pull requests
+
+For dependent work proceeding before its prerequisite merges, use GitHub stacked PRs through the `gh-stack` skill. A stack is an ordered chain with each PR based on its immediate prerequisite branch, so each diff shows only that layer. Keep independent work in separate stacks. A committed, verified parent can support a child implementation before merge when the task contract allows it; an explicit prerequisite-merged gate still applies unless the user changes it.
+
+Include the stack contract in every dependent worker's dispatch, including workers already assigned when dependencies change: its owned branch/worktree and PR, parent PR and exact head, required interfaces, merge authority, and responsibility to refresh parent state. Keep one owner per layer. The orchestrator communicates upstream changes; the dependent owner also fetches and checks actual parent state before review, publication, and merge rather than assuming an earlier handoff remains current.
+
+When a parent changes or merges, the dependent owner checks whether its layer needs rebasing or retargeting, updates through the stack workflow against the verified parent or resulting trunk, inspects the resulting diff, and refreshes affected checks and reviews. Serialize stack mutations and coordinate affected worktree owners: sync/rebase commands may rewrite other layers, so inspect their scope before running them. Report conflicts or unavailable stack support rather than silently flattening dependent work into unrelated PRs.
+
+Merge bottom-up only after prerequisites are actually merged and the owned PR meets its approval/check gates. When agent merging is authorized, each agent merges only its own PR. Inspect the stack merge's full target set: a command that also merges another owner's unmerged ancestors exceeds that ownership. When the repository reserves merging for the user, prepare the owned PR and wait for that user-owned merge instead. Stacking preserves dependency order; it grants no extra merge permission. Verify the actual resulting trunk before calling a prerequisite integrated or its ticket Done.
 
 ## Choose settings and control rework
 
