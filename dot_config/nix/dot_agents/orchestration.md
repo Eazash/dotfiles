@@ -37,6 +37,14 @@ Before acting on a follow-up, recover the current role, file ownership, and pend
 
 Route actionable findings to the existing implementer with the required behavior and return evidence. Use a continuation-capable dispatch when the worker is idle. Keep the correction open through dispatch, worker return, inspection of the changed revision, and the required renewed review. Use the runtime's supported wait/resume mechanism to collect the result; ending a turn with a promise does not arrange continuation. If continuation is unavailable, report the pending owner and that limitation explicitly. A handoff-only request may end at dispatch; a request to resolve findings ends at a verified correction, a real blocker, or a user-owned approval gate. Refresh evidence tied to the corrected revision and identify stale previews before handing the result back.
 
+## Report useful checkpoints
+
+The orchestrator owns user-facing progress updates. Report meaningful transitions such as implementation started, review started, addressing review findings, ready for approval, integrated, or blocked. State the affected work and what changed; combine simultaneous transitions into one concise update. Routine reads, dispatch acknowledgments, polling, unchanged status, individual passing checks, and repeated worker summaries stay out of the user-facing narrative. Respond to explicit status questions and surface material scope changes, failures, or decisions promptly.
+
+Carry this communication contract in worker assignments. Workers send a concise completion report with required evidence, or an early message when a blocker, ownership/dependency change, or decision requires action. Perform ordinary investigation and verification without narrating each step to the orchestrator; batch nonurgent findings into the return report. Necessary coordination continues, but each message must change an action, decision, dependency, or acceptance state rather than merely acknowledge receipt.
+
+Collect worker evidence without forwarding it verbatim. Publish the useful checkpoint once and keep detailed commands, logs, and measurements in the task record or final evidence where needed. Waiting remains active coordination, not a reason for repetitive progress messages; follow any higher-priority runtime communication requirements with the least redundant update that satisfies them.
+
 ## Review with one independent agent
 
 Use exactly one reviewer agent by default, independent of the implementer, covering both **Spec and acceptance** and **Standards and correctness**. This policy overrides the `code-review` skill's instructions to spawn parallel Standards and Spec subagents; retain its applicable review criteria and source-discovery steps. If already assigned as the reviewer, perform both passes yourself rather than spawning another reviewer.
