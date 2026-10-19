@@ -371,6 +371,11 @@
         name = "stremio";
         greedy = true;
       }
+      # Minimal GUI for AI code agents
+      {
+        name = "t3-code";
+        greedy = true;
+      }
       # Tiny native launcher, hotkeys, and clipboard history
       "abue-ammar/tinycast/tinycast"
       # Opensource Dictation App
