@@ -25,6 +25,9 @@
         "/System/Applications/Calendar.app"
       ];
     };
+    # Separate Spaces per display: each display gets its own menu bar, and the
+    # Dock and Cmd+Tab switcher can move to whichever display is in use.
+    spaces.spans-displays = false;
     finder.AppleShowAllExtensions = true;
     finder.FXPreferredViewStyle = "clmv";
     loginwindow.LoginwindowText = null;
