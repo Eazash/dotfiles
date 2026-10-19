@@ -15,7 +15,3 @@ Follow the `adhd-output` skill for every response: read `~/.agents/skills/adhd-o
 ## Codex
 
 **No auto-resolving questions.** Never set `autoResolutionMs` on `request_user_input`. A question waits for my answer; it never times out into the recommended option.
-
-## Migrations and delegation
-
-For code review, broad migrations, or delegated implementation, read `~/.config/nix/.agents/orchestration.md` before selecting reviewers, choosing slices, or assigning workers, and when handling follow-up feedback. Its reviewer-count policy takes precedence over the `code-review` skill’s parallel-reviewer default.
