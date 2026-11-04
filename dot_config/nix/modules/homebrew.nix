@@ -408,10 +408,6 @@
       autoUpdate = false;
 	  upgrade = true;
       cleanup = "uninstall";
-      extraFlags = [
-        # Reduce brew bundle verbosity
-        "--quiet"
-      ];
     };
   };
 }
