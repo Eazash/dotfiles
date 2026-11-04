@@ -112,6 +112,8 @@
       "graphviz"
       # Tool for glamorous shell scripts
       "gum"
+      # Hugging Face Hub CLI
+      "hf"
       # Command-line benchmarking tool
       "hyperfine"
       # API Support for your favorite torrent trackers
@@ -240,6 +242,11 @@
         name = "beekeeper-studio";
         greedy = true;
       }
+      # Display manager; HiDPI scaling, virtual screens, DDC control
+      {
+        name = "betterdisplay";
+        greedy = true;
+      }
       # OpenAI's official ChatGPT desktop app
       {
         name = "chatgpt";
@@ -304,11 +311,6 @@
       "keycastr"
       {
         name = "linear";
-        greedy = true;
-      }
-      # Lunar brightness manager
-      {
-        name = "lunar";
         greedy = true;
       }
       # Manual fan control for macs
@@ -382,6 +384,8 @@
       "typewhisper"
       # 3D printer slicing software
       "ultimaker-cura"
+      # Virtual machines UI using QEMU
+      "utm"
       {
         name = "visual-studio-code";
         greedy = true;
@@ -402,6 +406,7 @@
     enableZshIntegration = true;
     onActivation = {
       autoUpdate = false;
+	  upgrade = true;
       cleanup = "uninstall";
       extraFlags = [
         # Reduce brew bundle verbosity
