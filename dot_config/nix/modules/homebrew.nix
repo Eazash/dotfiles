@@ -192,6 +192,8 @@
       "telnet"
       # Terminal multiplexer
       "tmux"
+      # Extremely fast Python package installer and resolver
+      "uv"
       # High-performance data structure server that primarily serves key/value workloads
       "valkey"
       # Convert HTML to PDF
