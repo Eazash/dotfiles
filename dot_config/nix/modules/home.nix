@@ -129,6 +129,13 @@
       cldps = "claude -p --model sonnet";
       cldpo = "claude -p --model opus";
     };
+    # Login shells (GUI apps, agents): put mise shims on PATH. Interactive shells
+    # still get full `mise activate` in initContent below.
+    profileExtra = ''
+      eval "$(/opt/homebrew/bin/brew shellenv zsh)"
+      eval "$(/opt/homebrew/bin/mise activate zsh --shims)"
+    '';
+
     # Runs before compinit / oh-my-zsh sourcing
     initContent =
       let
