@@ -221,165 +221,84 @@
     ];
     casks = [
       # Professional creative suite; photo editor, illustrator, etc
-      {
-        name = "affinity";
-        greedy = true;
-      }
+      "affinity"
       # Android SDK platform tools (adb, fastboot)
       "android-platform-tools"
       # Official IDE for Android development
-      {
-        name = "android-studio";
-        greedy = true;
-      }
+      "android-studio"
       # Auto switch focus on mouse hover
       "autoraiseapp"
       # Privacy First browser
-      {
-        name = "brave-browser";
-        greedy = true;
-      }
+      "brave-browser"
       # Cross platform SQL editor and database management app
-      {
-        name = "beekeeper-studio";
-        greedy = true;
-      }
+      "beekeeper-studio"
       # Display manager; HiDPI scaling, virtual screens, DDC control
-      {
-        name = "betterdisplay";
-        greedy = true;
-      }
+      "betterdisplay"
       # OpenAI's official ChatGPT desktop app
-      {
-        name = "chatgpt";
-        greedy = true;
-      }
+      "chatgpt"
       # Claude desktop app
-      {
-        name = "claude";
-        greedy = true;
-      }
+      "claude"
       # OpenAI's coding agent that runs in your terminal
       "codex"
       # Claude Code parallelisation
-      {
-        name = "conductor";
-        greedy = true;
-      }
+      "conductor"
       # AI-powered code editor
-      {
-        name = "cursor";
-        greedy = true;
-      }
+      "cursor"
       # Switch light/dark mode based on the ambient light sensor
-      {
-        name = "darkmodebuddy";
-        greedy = true;
-      }
+      "darkmodebuddy"
       # Discord is discord
-      {
-        name = "discord";
-        greedy = true;
-      }
+      "discord"
       # Photography workflow application and raw developer
       "darktable"
       # Mozilla Firefox web browser
-      {
-        name = "firefox";
-        greedy = true;
-      }
+      "firefox"
       "font-hack-nerd-font"
       # Free and open-source image editor
       "gimp"
       # Cross-platform Git credential storage for multiple hosting providers
       "git-credential-manager"
-      {
-        name = "google-chrome";
-        greedy = true;
-      }
+      "google-chrome"
       # Menu bar application that displays the CPU speed limit due to thermal issues
       "hot"
       # Terminal emulator as alternative to Apple's Terminal app
-      {
-        name = "iterm2";
-        greedy = true;
-      }
+      "iterm2"
       # Keyboard keymap customizer
-      {
-        name = "karabiner-elements";
-        greedy = true;
-      }
+      "karabiner-elements"
       # Open-source keystroke visualiser
       "keycastr"
-      {
-        name = "linear";
-        greedy = true;
-      }
+      "linear"
       # Manual fan control for macs
       "macs-fan-control"
       # Privacy First VPN
-      {
-        name = "mullvad-vpn";
-        greedy = true;
-      }
+      "mullvad-vpn"
       # AI usage tracker for Cursor, Claude Code, Codex, Copilot and more
-      {
-        name = "openusage";
-        greedy = true;
-      }
+      "openusage"
       # Office Suite
       "onlyoffice"
       # Replacement for Docker Desktop
-      {
-        name = "orbstack";
-        greedy = true;
-      }
+      "orbstack"
       # Peer to peer Bitorrent client
       "qbittorrent"
       # AI meeting notes
-      {
-        name = "granola";
-        greedy = true;
-      }
+      "granola"
       # RAW photo processor
       "rawtherapee"
-      {
-        name = "raycast";
-        greedy = true;
-      }
+      "raycast"
       # Create desktop apps by chatting with AI (requires macOS 26 + arm64)
       "raycast-glaze"
       # Window management
-      {
-        name = "rectangle";
-        greedy = true;
-      }
+      "rectangle"
       # Screen recorder and editor
-      {
-        name = "screen-studio";
-        greedy = true;
-      }
+      "screen-studio"
       # Keeps the Mac awake with the lid closed, on battery
       "aboudjem/tap/sleepless"
       # Team communication and collaboration software
-      {
-        name = "slack";
-        greedy = true;
-      }
-      {
-        name = "Spotify";
-        greedy = true;
-      }
+      "slack"
+      "Spotify"
       # Open-source media center
-      {
-        name = "stremio";
-        greedy = true;
-      }
+      "stremio"
       # Minimal GUI for AI code agents
-      {
-        name = "t3-code";
-        greedy = true;
-      }
+      "t3-code"
       # Tiny native launcher, hotkeys, and clipboard history
       "abue-ammar/tinycast/tinycast"
       # Opensource Dictation App
@@ -388,10 +307,7 @@
       "ultimaker-cura"
       # Virtual machines UI using QEMU
       "utm"
-      {
-        name = "visual-studio-code";
-        greedy = true;
-      }
+      "visual-studio-code"
       # Free and open source cross-platform multimedia player
       "vlc"
       # Menu bar app for USB-C cable diagnostics
