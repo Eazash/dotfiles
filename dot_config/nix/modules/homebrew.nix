@@ -275,6 +275,8 @@
       "openusage"
       # Office Suite
       "onlyoffice"
+      # Android file transfer over MTP
+      "openmtp"
       # Replacement for Docker Desktop
       "orbstack"
       # Peer to peer Bitorrent client
