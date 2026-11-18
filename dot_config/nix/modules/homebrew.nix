@@ -267,6 +267,8 @@
       "iterm2"
       # Keyboard keymap customizer
       "karabiner-elements"
+      # Electronics design automation suite; schematics and PCB layout
+      "kicad"
       # Open-source keystroke visualiser
       "keycastr"
       "linear"
