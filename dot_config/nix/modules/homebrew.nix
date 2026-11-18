@@ -18,6 +18,7 @@
       "darrylmorley/whatcable"
       "abue-ammar/tinycast"
       "aboudjem/tap"
+      "producerguy/tap"
     ];
     brews = [
       # Run your GitHub Actions locally
@@ -218,6 +219,8 @@
       "vite-plus"
       # Kimi Code
       "kimi-code"
+      # Fan control for Apple Silicon (CLI + menu bar app); run `sudo thermalforge install` once after
+      "producerguy/tap/thermalforge"
     ];
     casks = [
       # Professional creative suite; photo editor, illustrator, etc
