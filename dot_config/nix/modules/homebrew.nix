@@ -329,7 +329,7 @@
     enableZshIntegration = true;
     onActivation = {
       autoUpdate = false;
-	  upgrade = true;
+      upgrade = false;
       cleanup = "uninstall";
     };
   };
