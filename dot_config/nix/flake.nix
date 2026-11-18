@@ -68,6 +68,9 @@
                 "abue-ammar/tinycast"
                 "darrylmorley/whatcable"
               ];
+              formulae = [
+                "producerguy/tap/thermalforge"
+              ];
             };
           };
         }
