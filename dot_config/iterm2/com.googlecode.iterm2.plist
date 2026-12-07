@@ -92337,7 +92337,7 @@
 			<key>Text</key>
 			<string></string>
 		</dict>
-		<key>0xf702-0x340000-0x7b</key>
+		<key>0xf702-0x340000-0x7b-0x1</key>
 		<dict>
 			<key>Action</key>
 			<integer>2</integer>
@@ -92357,7 +92357,7 @@
 			<key>Text</key>
 			<string></string>
 		</dict>
-		<key>0xf703-0x340000-0x7c</key>
+		<key>0xf703-0x340000-0x7c-0x1</key>
 		<dict>
 			<key>Action</key>
 			<integer>0</integer>
@@ -93233,7 +93233,7 @@
 			<key>Faint Text Alpha (Light)</key>
 			<real>0.5</real>
 			<key>Flashing Bell</key>
-			<false/>
+			<true/>
 			<key>Foreground Color</key>
 			<dict>
 				<key>Blue Component</key>
@@ -93493,6 +93493,14 @@
 			</dict>
 			<key>Send Code When Idle</key>
 			<false/>
+			<key>Send Idle Alert</key>
+			<false/>
+			<key>Send New Output Alert</key>
+			<false/>
+			<key>Send Session Ended Alert</key>
+			<false/>
+			<key>Send Terminal Generated Alerts</key>
+			<true/>
 			<key>Set Local Environment Vars</key>
 			<integer>0</integer>
 			<key>Shortcut</key>
@@ -93503,6 +93511,8 @@
 			<false/>
 			<key>Smart Cursor Color (Light)</key>
 			<false/>
+			<key>Suppress Alerts in Active Session</key>
+			<true/>
 			<key>Sync Title</key>
 			<false/>
 			<key>Tags</key>
@@ -95149,33 +95159,33 @@
 	</dict>
 	<key>Workgroups</key>
 	<data>
-	W3sidW5pcXVlSWRlbnRpZmllciI6ImJ1aWx0aW4uY2xhdWRlQ29kZSIsInNlc3Npb25z
-	IjpbeyJ1cmxTdHJpbmciOiIiLCJ0b29sYmFySXRlbXMiOlt7ImtpbmQiOiJtb2RlU3dp
-	dGNoZXIifSx7ImtpbmQiOiJnaXRTdGF0dXMifV0sImRpc3BsYXlOYW1lIjoiQ2hhdCIs
-	Im1vZGUiOiJyZWd1bGFyIiwicGVyRmlsZUNvbW1hbmQiOiIiLCJraW5kIjp7ImtpbmQi
-	OiJyb290In0sImNvbW1hbmQiOiIiLCJ1bmlxdWVJZGVudGlmaWVyIjoiYnVpbHRpbi5j
-	bGF1ZGVDb2RlLm1haW4ifSx7InVybFN0cmluZyI6IiIsInRvb2xiYXJJdGVtcyI6W3si
-	a2luZCI6Im1vZGVTd2l0Y2hlciJ9LHsia2luZCI6ImNoYW5nZWRGaWxlU2VsZWN0b3Ii
-	fSx7ImtpbmQiOiJnaXRCYXNlU2VsZWN0b3IifSx7InJlbG9hZFNob3J0Y3V0Ijp7InNl
-	cmlhbGl6ZWQiOiIweDcyLTB4MTAwMDAwLTB4ZiJ9LCJraW5kIjoibmF2aWdhdGlvbiIs
-	ImJhY2tTaG9ydGN1dCI6eyJzZXJpYWxpemVkIjoiMHhmNzAyLTB4MzQwMDAwLTB4N2Ii
-	fSwiZm9yd2FyZFNob3J0Y3V0Ijp7InNlcmlhbGl6ZWQiOiIweGY3MDMtMHgzNDAwMDAt
-	MHg3YyJ9fV0sImRpc3BsYXlOYW1lIjoiRGlmZiIsIm1vZGUiOiJkaWZmIiwicGVyRmls
-	ZUNvbW1hbmQiOiJnaXQgZGlmZnRvb2wgLXkgLXggdmltZGlmZiBcXChnaXRCYXNlKSAt
-	LSBcXChmaWxlKSIsInBhcmVudElEIjoiYnVpbHRpbi5jbGF1ZGVDb2RlLm1haW4iLCJr
-	aW5kIjp7ImtpbmQiOiJwZWVyIn0sImNvbW1hbmQiOiJnaXQgZGlmZnRvb2wgLXkgLXgg
-	dmltZGlmZiBcXChnaXRCYXNlKSIsInVuaXF1ZUlkZW50aWZpZXIiOiJidWlsdGluLmNs
-	YXVkZUNvZGUuZGlmZiJ9LHsidXJsU3RyaW5nIjoiIiwidG9vbGJhckl0ZW1zIjpbeyJr
-	aW5kIjoibW9kZVN3aXRjaGVyIn0seyJraW5kIjoicmVsb2FkIiwic2hvcnRjdXQiOnsi
-	c2VyaWFsaXplZCI6IjB4NzItMHgxMDAwMDAtMHhmIn19XSwiZGlzcGxheU5hbWUiOiJD
-	b2RlIFJldmlldyIsIm1vZGUiOiJjb2RlUmV2aWV3IiwicGVyRmlsZUNvbW1hbmQiOiIi
-	LCJwYXJlbnRJRCI6ImJ1aWx0aW4uY2xhdWRlQ29kZS5tYWluIiwia2luZCI6eyJraW5k
-	IjoicGVlciJ9LCJjb21tYW5kIjoiY2xhdWRlIFxcKGNvZGVSZXZpZXdQcm9tcHQpIC0t
+	W3sidW5pcXVlSWRlbnRpZmllciI6ImJ1aWx0aW4uY2xhdWRlQ29kZSIsIm5hbWUiOiJD
+	bGF1ZGUgQ29kZSIsInNlc3Npb25zIjpbeyJwZXJGaWxlQ29tbWFuZCI6IiIsImtpbmQi
+	Onsia2luZCI6InJvb3QifSwidXJsU3RyaW5nIjoiIiwiZGlzcGxheU5hbWUiOiJDaGF0
+	IiwidW5pcXVlSWRlbnRpZmllciI6ImJ1aWx0aW4uY2xhdWRlQ29kZS5tYWluIiwibW9k
+	ZSI6InJlZ3VsYXIiLCJjb21tYW5kIjoiIiwidG9vbGJhckl0ZW1zIjpbeyJraW5kIjoi
+	bW9kZVN3aXRjaGVyIn0seyJraW5kIjoiZ2l0U3RhdHVzIn0seyJraW5kIjoiYXV0b1Jl
+	cXVlc3RSZXZpZXdXaGVuSWRsZSJ9XX0seyJwZXJGaWxlQ29tbWFuZCI6ImdpdCBkaWZm
+	dG9vbCAteSAteCB2aW1kaWZmIFxcKGdpdEJhc2UpIC0tIFxcKGZpbGUpIiwia2luZCI6
+	eyJraW5kIjoicGVlciJ9LCJwYXJlbnRJRCI6ImJ1aWx0aW4uY2xhdWRlQ29kZS5tYWlu
+	IiwidXJsU3RyaW5nIjoiIiwiZGlzcGxheU5hbWUiOiJEaWZmIiwidW5pcXVlSWRlbnRp
+	ZmllciI6ImJ1aWx0aW4uY2xhdWRlQ29kZS5kaWZmIiwibW9kZSI6ImRpZmYiLCJjb21t
+	YW5kIjoiZ2l0IGRpZmZ0b29sIC15IC14IHZpbWRpZmYgXFwoZ2l0QmFzZSkiLCJ0b29s
+	YmFySXRlbXMiOlt7ImtpbmQiOiJtb2RlU3dpdGNoZXIifSx7ImtpbmQiOiJjaGFuZ2Vk
+	RmlsZVNlbGVjdG9yIn0seyJraW5kIjoiZ2l0QmFzZVNlbGVjdG9yIn0seyJraW5kIjoi
+	bmF2aWdhdGlvbiIsImZvcndhcmRTaG9ydGN1dCI6eyJzZXJpYWxpemVkIjoiMHhmNzAz
+	LTB4MzQwMDAwLTB4N2MifSwiYmFja1Nob3J0Y3V0Ijp7InNlcmlhbGl6ZWQiOiIweGY3
+	MDItMHgzNDAwMDAtMHg3YiJ9LCJyZWxvYWRTaG9ydGN1dCI6eyJzZXJpYWxpemVkIjoi
+	MHg3Mi0weDEwMDAwMC0weGYifX1dfSx7InBlckZpbGVDb21tYW5kIjoiIiwia2luZCI6
+	eyJraW5kIjoicGVlciJ9LCJwYXJlbnRJRCI6ImJ1aWx0aW4uY2xhdWRlQ29kZS5tYWlu
+	IiwidXJsU3RyaW5nIjoiIiwiZGlzcGxheU5hbWUiOiJDb2RlIFJldmlldyIsInVuaXF1
+	ZUlkZW50aWZpZXIiOiJidWlsdGluLmNsYXVkZUNvZGUucmV2aWV3IiwibW9kZSI6ImNv
+	ZGVSZXZpZXciLCJjb21tYW5kIjoiY2xhdWRlIFxcKGNvZGVSZXZpZXdQcm9tcHQpIC0t
 	YXBwZW5kLXN5c3RlbS1wcm9tcHQtZmlsZSAnXFwoY29kZVJldmlld1N5c3RlbVByb21w
-	dEZpbGUpJyAtLXNldHRpbmdzICdcXChpdGVybTIuYXBwQnVuZGxlUGF0aClcL0NvbnRl
-	bnRzXC9SZXNvdXJjZXNcL2NvZGUtcmV2aWV3LXNldHRpbmdzLnR4dCciLCJ1bmlxdWVJ
-	ZGVudGlmaWVyIjoiYnVpbHRpbi5jbGF1ZGVDb2RlLnJldmlldyJ9XSwibmFtZSI6IkNs
-	YXVkZSBDb2RlIn1d
+	dEZpbGUpJyAtLXNldHRpbmdzICdcXChjb2RlUmV2aWV3U2V0dGluZ3NGaWxlKSciLCJ0
+	b29sYmFySXRlbXMiOlt7ImtpbmQiOiJtb2RlU3dpdGNoZXIifSx7InNob3J0Y3V0Ijp7
+	InNlcmlhbGl6ZWQiOiIweDcyLTB4MTAwMDAwLTB4ZiJ9LCJraW5kIjoicmVsb2FkIn0s
+	eyJraW5kIjoiYXV0b1NlbmRDbGlwcGluZ3NXaGVuSWRsZSJ9XX1dfV0=
 	</data>
 	<key>findMode_iTerm</key>
 	<integer>2</integer>
