@@ -1,7 +1,3 @@
-## Output style
-
-Follow the `adhd-output` skill for every response: read `~/.agents/skills/adhd-output/SKILL.md` at session start unless its rules are already in context.
-
 ## References
 
 **Self-describing references.** Name fixtures, tests, findings, and tickets by what they are: a real name or a descriptive slug (`the $20 unit listing`, `cart-hooks-silent`), readable without a lookup table. External array positions (`items[0]`, Stripe `line_items[1]`) are real identifiers; label them beside the index (`items[0]`, the unit line).
