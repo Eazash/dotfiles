@@ -23,10 +23,6 @@ let
   agentsFile = config.lib.file.mkOutOfStoreSymlink "${config.home.homeDirectory}/.config/nix/.agents/AGENTS.md";
 in
 {
-  # Kept in chezmoi as an age-encrypted file so work-specific config stays
-  # out of the public dotfiles repo.
-  imports = [ ./claude-private.nix ];
-
   home.file =
     skillLinks ".agents/skills"
     // skillLinks ".claude/skills"
