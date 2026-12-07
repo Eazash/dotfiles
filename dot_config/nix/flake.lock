@@ -105,11 +105,11 @@
     "skills": {
       "flake": false,
       "locked": {
-        "lastModified": 1795103674,
-        "narHash": "sha256-66PlegaGKkiB464nL5ysdF+/xAKscI/MC6Ynb/hiFVM=",
+        "lastModified": 1796131739,
+        "narHash": "sha256-4c+RsrslRamq+qBLp34gqV1pJnqbb8xY8Lpy/D1qcNg=",
         "ref": "refs/heads/main",
-        "rev": "3f0e7eb5132db6629680f540fc1be862d3025d02",
-        "revCount": 11,
+        "rev": "2a85d7e23e526b04dec1a99f86f56ca7fc0038a7",
+        "revCount": 14,
         "type": "git",
         "url": "ssh://git@github.com/Eazash/skills"
       },
