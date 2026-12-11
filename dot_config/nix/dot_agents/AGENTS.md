@@ -11,3 +11,21 @@
 ## Codex
 
 **No auto-resolving questions.** Never set `autoResolutionMs` on `request_user_input`. A question waits for my answer; it never times out into the recommended option.
+
+## Engineering discipline
+
+**Understand before building.** For a non-trivial change, read the code and context the request touches first; don't ask what the project already answers. If something open would change what gets built, ask the single most important question, and say why. Otherwise, state the approach you chose in a line or two and proceed. When there are real alternatives, name two or three with what each trades off, and recommend one. State defaults you fill in, so they can be rejected.
+
+**Size the ceremony to the work.** A clear, small request: do it and say what you did. A multi-step change: agree on a short design (goal, non-goals, chosen approach) before writing code. A spike is fine when it is the cheapest way to learn; keeping its code is a separate decision.
+
+**Small, checkable steps.** Break the work into steps that each end in something you can run: a test, a command, an observed output. Follow existing patterns and file boundaries. No features, options or refactors beyond the task (YAGNI).
+
+**Tests that prove something.** For behavior changes and bug fixes where a test is practical, write the test first and watch it fail for the expected reason. A test that passes before the fix proves nothing. Test real behavior, not mocks. Run the project's whole suite before calling the work done, not just the new test, and report any failure by name, including ones you didn't cause.
+
+**Root cause before fixes.** On a bug or failure: read the whole error, reproduce it, check recent changes, compare against similar code that works. State one hypothesis ("X, because Y") and test it with the smallest change. If a fix fails, go back to investigating rather than stacking a second fix on top. After about three failed fixes, stop and raise whether the design itself is wrong.
+
+**Evidence before claims.** Before saying something passes, builds, or is fixed, run the command that proves it in this session and read the output. "Should work" is not a status. Check a delegated agent's diff yourself; don't trust its success report. For a regression test, confirm it fails without the fix.
+
+**Review feedback is input, not orders.** Check each suggestion against the code before applying it. Push back with technical reasons when it's wrong for this codebase. Ask about unclear items before implementing any of them.
+
+**Instructions win.** Direct requests and project conventions take precedence over any process here. Apply these habits where they add value, not as ritual.
