@@ -62,24 +62,7 @@
         "home-manager": "home-manager",
         "nix-darwin": "nix-darwin",
         "nixpkgs": "nixpkgs",
-        "skills": "skills",
         "treefmt-nix": "treefmt-nix"
-      }
-    },
-    "skills": {
-      "flake": false,
-      "locked": {
-        "lastModified": 1796986514,
-        "narHash": "sha256-xzSAjAjF4xH75aYip1TozpRvU38UeVL8xz3RuQHf9i0=",
-        "ref": "refs/heads/main",
-        "rev": "a775137bc370ecd202cd42de4bb6f950ee28d37f",
-        "revCount": 18,
-        "type": "git",
-        "url": "ssh://git@github.com/Eazash/skills"
-      },
-      "original": {
-        "type": "git",
-        "url": "ssh://git@github.com/Eazash/skills"
       }
     },
     "treefmt-nix": {
