@@ -1,0 +1,19 @@
+#!/bin/bash
+# skills-lock.json sha256: {{ include "skills-lock.json" | sha256sum }}
+# Install the skills pinned in ~/skills-lock.json. Home is the skills.sh
+# "project", so project skills land in ~/.agents/skills (most agents) with
+# links from ~/.claude/skills. Update with `cd ~ && skills update -p`, then
+# `chezmoi re-add ~/skills-lock.json`.
+set -euo pipefail
+
+mise=/opt/homebrew/bin/mise
+if [[ ! -x "$mise" ]]; then
+  echo "mise missing: run darwin-rebuild switch, then chezmoi apply" >&2
+  exit 1
+fi
+
+cd "$HOME"
+DO_NOT_TRACK=1 exec "$mise" exec bun -- bunx skills@1.10.1 install \
+  -a amp -a cline -a codex -a cursor -a droid -a fx -a gemini-cli \
+  -a github-copilot -a kilo -a kimi-code-cli -a opencode -a pi -a warp \
+  -a zed -a claude-code

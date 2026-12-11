@@ -1,7 +1,0 @@
-# Personal agent skills, cloned once and pulled weekly (or on
-# `chezmoi update` / `chezmoi apply --refresh-externals`).
-# run_after_link-skills.sh links each skill into the agent skill dirs.
-[".local/share/skills"]
-type = "git-repo"
-url = "git@github.com:Eazash/skills.git"
-refreshPeriod = "168h"
