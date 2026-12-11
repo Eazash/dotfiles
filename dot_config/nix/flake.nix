@@ -5,8 +5,6 @@
     nix-darwin.url = "github:nix-darwin/nix-darwin/master";
     nix-darwin.inputs.nixpkgs.follows = "nixpkgs";
 
-    nix-homebrew.url = "github:zhaofengli/nix-homebrew";
-
     home-manager.url = "github:nix-community/home-manager";
     home-manager.inputs.nixpkgs.follows = "nixpkgs";
 
@@ -24,7 +22,6 @@
       self,
       nix-darwin,
       nixpkgs,
-      nix-homebrew,
       home-manager,
       treefmt-nix,
       skills,
@@ -42,38 +39,8 @@
         ./modules/security.nix
         ./modules/system.nix
         ./modules/system-defaults.nix
-        ./modules/homebrew.nix
+        ./modules/homebrew-bootstrap.nix
         ./modules/configuration.nix
-        nix-homebrew.darwinModules.nix-homebrew
-        {
-          nix-homebrew = {
-            enable = true;
-            enableRosetta = true;
-            user = "ezra";
-            autoMigrate = true;
-            trust = {
-              taps = [
-                "altinity/clickhouse"
-                "aws/tap"
-                "circleci-public/circleci"
-                "dart-lang/dart"
-                "leoafarias/fvm"
-                "libsql/sqld"
-                "nikitabobko/tap"
-                "sst/tap"
-                "stripe/stripe-cli"
-                "supabase/tap"
-                "tursodatabase/tap"
-                "dimentium/autoraise"
-                "abue-ammar/tinycast"
-                "darrylmorley/whatcable"
-              ];
-              formulae = [
-                "producerguy/tap/thermalforge"
-              ];
-            };
-          };
-        }
         home-manager.darwinModules.home-manager
         {
           home-manager.useGlobalPkgs = true;

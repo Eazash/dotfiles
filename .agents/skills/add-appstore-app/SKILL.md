@@ -1,8 +1,8 @@
 ---
 name: add-appstore-app
-description: Add a Mac App Store app to the Nix darwin config using mas. Use when user wants to install an App Store app, add an app to masApps, or says "add X from the App Store".
+description: Add a Mac App Store app to the global Brewfile using mas. Use when user wants to install an App Store app, add a mas entry, or says "add X from the App Store".
 user-invocable: false
-allowed-tools: Edit(modules/homebrew.nix), Bash(mas info *), Bash(mas search *)
+allowed-tools: Edit(.brew/Brewfile), Bash(mas info *), Bash(mas search *)
 ---
 
 # Adding an App Store App
@@ -25,23 +25,17 @@ mas search "<app-name>"
 - If searching: if the first result is an exact match (case-insensitive) → confirm with the user and proceed
 - If no exact match → show the top 5 results and ask the user which one to install
 
-### 3. Add to `masApps` in `~/.config/nix/modules/homebrew.nix`
+### 3. Add it under `# Mac App Store apps` in `.brew/Brewfile`
 
 Insert a new entry, keeping alphabetical order:
 
-```nix
-masApps = {
-  "Existing App" = 123456789;
-  "New App Name" = <ID>;
-};
+```ruby
+mas "Existing App", id: 123456789
+mas "New App Name", id: <ID>
 ```
 
 Use the Edit tool to insert the line.
 
-### 4. Suggest a darwin rebuild
+### 4. Apply
 
-```bash
-sudo darwin-rebuild switch --flake ~/.config/nix#m5
-```
-
-<!-- TODO: detect the correct selector (m1/m5) from hostname automatically -->
+Follow the `apply-homebrew-changes` skill.

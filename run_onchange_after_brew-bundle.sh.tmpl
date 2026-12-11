@@ -1,0 +1,11 @@
+#!/bin/bash
+# Brewfile sha256: {{ include ".brew/Brewfile" | sha256sum }}
+set -euo pipefail
+
+brew=/opt/homebrew/bin/brew
+if [[ ! -x "$brew" ]]; then
+  echo "Homebrew missing: run darwin-rebuild switch, then chezmoi apply" >&2
+  exit 1
+fi
+
+exec "$brew" bundle install --global --no-upgrade
