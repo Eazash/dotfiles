@@ -229,6 +229,8 @@
       lib.mkMerge [
         zshConfigEarlyInit
         zshConfigGeneral
+        # `brew` wrapper that records install/uninstall/tap/untap in the global Brewfile
+        (lib.mkOrder 1000 (builtins.readFile ./brew-wrapper.zsh))
       ];
   };
 }
