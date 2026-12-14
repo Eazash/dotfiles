@@ -2,16 +2,9 @@
 
 **Self-describing references.** Name fixtures, tests, findings, and tickets by what they are: a real name or a descriptive slug (`the $20 unit listing`, `cart-hooks-silent`), readable without a lookup table. External array positions (`items[0]`, Stripe `line_items[1]`) are real identifiers; label them beside the index (`items[0]`, the unit line).
 
-## Records of work
+## Tickets
 
-**Keep the record in step with the work.** The ticket, PR body, spec or to-do that describes a piece of work is part of that work. When a session changes something true about the work, update the record in that same session, before reporting done. Don't leave it in the chat. Find the ticket from the prompt, branch name or commits. In Linear:
-
-- Starting work on a ticket: move it to In Progress.
-- Opening a PR: the ticket is linked to it and in In Review.
-- A decision changes scope, copy or approach: edit the ticket text to match, and add a comment saying what changed and why.
-- Blocked, split or dropped: set the state that fits, and comment with the reason or the follow-up tickets.
-
-Tracker automation, such as the GitHub integration moving tickets when a PR opens or merges, may already make a move: read the state afterwards and fix only what is wrong. State moves, comments and edits that record your decision need no confirmation. Name each record you changed in your final message. If you can't reach the tracker, say what should change instead.
+**Keep ticket state true.** When a session starts, finishes, blocks or drops work on a ticket, set its state to match before reporting done. Use the tracker's own states, and check what its automation already moved. Edit ticket text only when the request itself changed, and then write the new request, not its history. Neither needs confirmation.
 
 ## Chrome DevTools MCP
 
