@@ -218,6 +218,11 @@
           # Vite+
           [[ -e "$HOME/.vite-plus/env" ]] && source "$HOME/.vite-plus/env"
 
+          # Rex
+          if [ -n "$REX_BIN_DIR" ]; then
+            export PATH="$REX_BIN_DIR:$PATH"
+          fi
+
           ## Keybindings
           bindkey "^[^[[C"     forward-word       # Option + Right
           bindkey "^[^[[D"     backward-word      # Option + Left
