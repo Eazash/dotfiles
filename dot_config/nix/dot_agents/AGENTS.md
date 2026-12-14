@@ -4,7 +4,7 @@
 
 ## Tickets
 
-**Keep ticket state true.** When a session starts, finishes, blocks or drops work on a ticket, set its state to match before reporting done. Use the tracker's own states, and check what its automation already moved. Edit ticket text only when the request itself changed, and then write the new request, not its history. Neither needs confirmation.
+**Keep ticket state true.** When a session starts, finishes, blocks or drops work on a ticket, set its state to match before reporting done. Use the tracker's own states, and check what its automation already moved.
 
 ## Chrome DevTools MCP
 
