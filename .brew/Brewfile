@@ -317,3 +317,5 @@ mas "Snap", id: 418073146
 mas "Telegram", id: 747648890
 mas "WhatsApp Messenger", id: 310633997
 mas "Xcode", id: 497799835
+# Browser automation CLI for AI agents
+brew "agent-browser"
