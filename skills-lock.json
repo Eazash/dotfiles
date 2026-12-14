@@ -7,6 +7,13 @@
       "source": "Eazash/skills",
       "sourceType": "github"
     },
+    "agent-browser": {
+      "commit": "d0f06133e8e30f699c6ac7d435e4dd04c899beea",
+      "computedHash": "a0dfac7503f69bcf529b2660fc79964064c4f179eb65695904ddc45fc0d99d20",
+      "skillPath": "skills/agent-browser/SKILL.md",
+      "source": "vercel-labs/agent-browser",
+      "sourceType": "github"
+    },
     "blind-spot-review": {
       "commit": "dd782140ab0eebd4c69c087923dab0a7d90bf395",
       "computedHash": "c1ed848c4abf07ede697e5e257cd0f7e3db7566f831d630517e133adf0cb54e1",
