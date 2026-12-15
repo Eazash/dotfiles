@@ -15,11 +15,9 @@
       "sourceType": "github"
     },
     "blind-spot-review": {
-      "commit": "dd782140ab0eebd4c69c087923dab0a7d90bf395",
-      "computedHash": "c1ed848c4abf07ede697e5e257cd0f7e3db7566f831d630517e133adf0cb54e1",
-      "skillPath": "blind-spot-review/SKILL.md",
-      "source": "Eazash/skills",
-      "sourceType": "github"
+      "computedHash": "15b3b99178d3720a198d5fe187f82e48460b951cace75a6e4b582e02917a2091",
+      "source": "./Projects/Personal/skills",
+      "sourceType": "local"
     },
     "caveman-commit": {
       "commit": "c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97",
