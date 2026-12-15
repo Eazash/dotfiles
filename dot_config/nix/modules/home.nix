@@ -140,10 +140,9 @@
     initContent =
       let
         zshConfigEarlyInit = lib.mkOrder 500 ''
-          if type brew &>/dev/null; then
-            FPATH="$(brew --prefix)/share/zsh/site-functions:''${FPATH}"
-          fi
-          eval "$(brew shellenv zsh)"
+          # Absolute path: non-login shells skip .zprofile, so brew isn't on PATH yet.
+          # Also adds Homebrew's completions to fpath.
+          eval "$(/opt/homebrew/bin/brew shellenv zsh)"
 
           disable -r time
         '';
