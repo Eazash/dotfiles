@@ -12,7 +12,6 @@ tap "supabase/tap", trusted: true
 tap "tursodatabase/tap", trusted: true
 tap "dimentium/autoraise", trusted: true
 tap "darrylmorley/whatcable", trusted: true
-tap "abue-ammar/tinycast", trusted: true
 tap "aboudjem/tap"
 tap "producerguy/tap"
 
@@ -299,7 +298,7 @@ cask "stremio"
 # Minimal GUI for AI code agents
 cask "t3-code"
 # Tiny native launcher, hotkeys, and clipboard history
-cask "abue-ammar/tinycast/tinycast", trusted: true
+cask "tinycast"
 # Opensource Dictation App
 cask "typewhisper"
 # 3D printer slicing software
