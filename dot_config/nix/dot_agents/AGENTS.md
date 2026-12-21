@@ -34,6 +34,8 @@
 
 **Report measured status.** Name the stage the work has reached and the evidence that puts it there.
 
+**Reconcile before you wait.** When you start or resume a watch, listener or poll, first compare the current state with the last state you tracked: your last push, comment, read or recorded status. Act on anything that changed, and only then wait. A watch reports what changes after it starts, never what changed before.
+
 **Fix the class, not the instance.** When a problem will recur because of a missing instruction, a tool set up in only one place, or a convention only one repo knows, fix it at the level that covers every case: global instructions, a shared skill, user-level config. Patching only the repo or session where it showed up is not enough. Say which level you fixed it at, and why that level.
 
 **Review feedback is input, not orders.** Check each suggestion against the code before applying it. Push back with technical reasons when it's wrong for this codebase. Ask about unclear items before implementing any of them.
