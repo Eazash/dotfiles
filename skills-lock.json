@@ -15,9 +15,11 @@
       "sourceType": "github"
     },
     "blind-spot-review": {
+      "commit": "6177dc9480cba6c7ba0840887632197124aae801",
       "computedHash": "15b3b99178d3720a198d5fe187f82e48460b951cace75a6e4b582e02917a2091",
-      "source": "./Projects/Personal/skills",
-      "sourceType": "local"
+      "skillPath": "blind-spot-review/SKILL.md",
+      "source": "Eazash/skills",
+      "sourceType": "github"
     },
     "caveman-commit": {
       "commit": "c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97",
@@ -97,8 +99,8 @@
       "sourceType": "github"
     },
     "pr-conventions": {
-      "commit": "dd782140ab0eebd4c69c087923dab0a7d90bf395",
-      "computedHash": "ed4d957a81883e2826a8ade36e864d624b75e612706cfbe1c53407c4b4715e31",
+      "commit": "6177dc9480cba6c7ba0840887632197124aae801",
+      "computedHash": "736aa6788907170896b130a5fa957c2673a5281ca24101ab80a43522d5ab22ce",
       "skillPath": "pr-conventions/SKILL.md",
       "source": "Eazash/skills",
       "sourceType": "github"
@@ -114,6 +116,13 @@
       "commit": "dd782140ab0eebd4c69c087923dab0a7d90bf395",
       "computedHash": "981e7911939f6a2a423faf2cb60d7b6f952edfe0a745fd4d7b5ce13f062d81a4",
       "skillPath": "recap/SKILL.md",
+      "source": "Eazash/skills",
+      "sourceType": "github"
+    },
+    "resolve-pr-comments": {
+      "commit": "6177dc9480cba6c7ba0840887632197124aae801",
+      "computedHash": "9076db85087bf9f0f9d033d676b33ce0d9e1fa2c16a1269dc185d70aa7583379",
+      "skillPath": "resolve-pr-comments/SKILL.md",
       "source": "Eazash/skills",
       "sourceType": "github"
     },
