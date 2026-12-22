@@ -44,25 +44,28 @@
           home-manager.backupFileExtension = "home-manager-backup";
         }
       ];
+      mkHost =
+        name:
+        nix-darwin.lib.darwinSystem {
+          system = "aarch64-darwin";
+          specialArgs = { inherit self; };
+          modules = commonModules ++ [
+            {
+              networking.hostName = name; # also sets LocalHostName
+              networking.computerName = name;
+            }
+          ];
+        };
     in
     {
       formatter.${system} = treefmtEval.config.build.wrapper;
 
-      # Build darwin flake using:
-      # $ sudo darwin-rebuild build --flake .#m1
-      darwinConfigurations."m1" = nix-darwin.lib.darwinSystem {
-        system = "aarch64-darwin";
-        specialArgs = { inherit self; };
-        modules = commonModules;
-      };
-
-      darwinConfigurations."m5" = nix-darwin.lib.darwinSystem {
-        system = "aarch64-darwin";
-        specialArgs = { inherit self; };
-        modules = commonModules;
-      };
+      # The attribute name is also the machine's hostname, so once a host has
+      # switched once, `sudo darwin-rebuild switch --flake ~/.config/nix` picks it.
+      darwinConfigurations."arthur-mbp-m1" = mkHost "arthur-mbp-m1";
+      darwinConfigurations."zaphod-mbp-m5" = mkHost "zaphod-mbp-m5";
 
       # Expose the package set, including overlays, for convenience.
-      darwinPackages = self.darwinConfigurations."m1".pkgs;
+      darwinPackages = self.darwinConfigurations."zaphod-mbp-m5".pkgs;
     };
 }
