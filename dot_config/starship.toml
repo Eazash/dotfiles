@@ -1,0 +1,7 @@
+command_timeout = 2000
+scan_timeout = 60
+
+# Show the short machine name (arthur, zaphod) everywhere, not only over ssh.
+[hostname]
+ssh_only = false
+trim_at = "-"
