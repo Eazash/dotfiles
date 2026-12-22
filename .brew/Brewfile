@@ -4,7 +4,6 @@ tap "aws/tap", trusted: true
 tap "circleci-public/circleci", trusted: true
 tap "dart-lang/dart", trusted: true
 tap "leoafarias/fvm", trusted: true
-tap "libsql/sqld", trusted: true
 tap "nikitabobko/tap", trusted: true
 tap "sst/tap", trusted: true
 tap "stripe/stripe-cli", trusted: true
