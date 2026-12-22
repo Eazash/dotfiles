@@ -13,7 +13,6 @@ tap "tursodatabase/tap", trusted: true
 tap "dimentium/autoraise", trusted: true
 tap "darrylmorley/whatcable", trusted: true
 tap "aboudjem/tap"
-tap "producerguy/tap"
 
 # Formulae
 # Run your GitHub Actions locally
@@ -208,8 +207,6 @@ brew "supabase/tap/supabase", trusted: true
 brew "vite-plus"
 # Kimi Code
 brew "kimi-code"
-# Fan control for Apple Silicon (CLI + menu bar app); run `sudo thermalforge install` once after
-brew "producerguy/tap/thermalforge", trusted: true
 # Mac App Store command-line interface
 brew "mas"
 
@@ -320,7 +317,6 @@ mas "Xcode", id: 497799835
 brew "agent-browser"
 # Exclude folders from Spotlight indexing on macOS
 brew "mattt/tap/mdexclude"
-brew "jsdelivr/globalping/globalping"
 # Curl statistics made simple
 brew "httpstat"
 # Sentry command-line tool for error monitoring and debugging
