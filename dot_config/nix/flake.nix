@@ -45,16 +45,19 @@
         }
       ];
       mkHost =
-        name:
+        name: extraModules:
         nix-darwin.lib.darwinSystem {
           system = "aarch64-darwin";
           specialArgs = { inherit self; };
-          modules = commonModules ++ [
-            {
-              networking.hostName = name; # also sets LocalHostName
-              networking.computerName = name;
-            }
-          ];
+          modules =
+            commonModules
+            ++ extraModules
+            ++ [
+              {
+                networking.hostName = name; # also sets LocalHostName
+                networking.computerName = name;
+              }
+            ];
         };
     in
     {
@@ -62,8 +65,8 @@
 
       # The attribute name is also the machine's hostname, so once a host has
       # switched once, `sudo darwin-rebuild switch --flake ~/.config/nix` picks it.
-      darwinConfigurations."arthur-mbp-m1" = mkHost "arthur-mbp-m1";
-      darwinConfigurations."zaphod-mbp-m5" = mkHost "zaphod-mbp-m5";
+      darwinConfigurations."arthur-mbp-m1" = mkHost "arthur-mbp-m1" [ ./modules/tailscale-ssh.nix ];
+      darwinConfigurations."zaphod-mbp-m5" = mkHost "zaphod-mbp-m5" [ ];
 
       # Expose the package set, including overlays, for convenience.
       darwinPackages = self.darwinConfigurations."zaphod-mbp-m5".pkgs;
