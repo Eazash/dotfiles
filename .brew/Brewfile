@@ -316,8 +316,8 @@ mas "Xcode", id: 497799835
 # Browser automation CLI for AI agents
 brew "agent-browser"
 # Exclude folders from Spotlight indexing on macOS
-brew "mattt/tap/mdexclude"
+brew "mattt/tap/mdexclude", trusted: true
 # Curl statistics made simple
 brew "httpstat"
 # Sentry command-line tool for error monitoring and debugging
-brew "getsentry/tools/sentry"
+brew "getsentry/tools/sentry", trusted: true
