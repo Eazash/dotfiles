@@ -136,6 +136,14 @@
       eval "$(/opt/homebrew/bin/mise activate zsh --shims)"
     '';
 
+    # Every zsh, including `ssh host cmd`, which Rex uses to reach other hosts.
+    # Rex terminals set REX_BIN_DIR; elsewhere fall back to the install path.
+    envExtra = ''
+      rex_bin="''${REX_BIN_DIR:-$HOME/Library/Application Support/com.superlogical.rex/RexServer/Versions/Current/Rex Server.app/Contents/MacOS}"
+      [[ -d $rex_bin ]] && path=("$rex_bin" $path)
+      unset rex_bin
+    '';
+
     # Runs before compinit / oh-my-zsh sourcing
     initContent =
       let
@@ -216,11 +224,6 @@
 
           # Vite+
           [[ -e "$HOME/.vite-plus/env" ]] && source "$HOME/.vite-plus/env"
-
-          # Rex
-          if [ -n "$REX_BIN_DIR" ]; then
-            export PATH="$REX_BIN_DIR:$PATH"
-          fi
 
           ## Keybindings
           bindkey "^[^[[C"     forward-word       # Option + Right
