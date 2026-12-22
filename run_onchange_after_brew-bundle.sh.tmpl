@@ -8,4 +8,4 @@ if [[ ! -x "$brew" ]]; then
   exit 1
 fi
 
-exec "$brew" bundle install --global --no-upgrade
+exec "$brew" bundle install --file ~/.homebrew/Brewfile --no-upgrade
