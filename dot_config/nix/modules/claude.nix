@@ -6,8 +6,8 @@ let
   agentsFile = config.lib.file.mkOutOfStoreSymlink "${config.home.homeDirectory}/.config/nix/.agents/AGENTS.md";
 in
 {
-  # Skills are cloned and linked by chezmoi: see .chezmoiexternal.toml and
-  # run_after_link-skills.sh in the chezmoi source root.
+  # Skills are installed by chezmoi, not here: skills-lock.json pins them and
+  # run_onchange_after_skills-install.sh.tmpl installs them (chezmoi source root).
   home.file = {
     # One global instructions file for every agent. Codex and OpenCode read it
     # natively; Claude Code reaches it through an @-import in ~/.claude/CLAUDE.md,
