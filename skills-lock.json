@@ -42,6 +42,13 @@
       "source": "Eazash/skills",
       "sourceType": "github"
     },
+    "conversational-tone": {
+      "commit": "afcd63bec8153450ffdaede45e0e92fc055f22c3",
+      "computedHash": "db8ae657f9c4beab48870da634c7c49954bc34bc10e5d9cb3c475a1135095e85",
+      "skillPath": "conversational-tone/SKILL.md",
+      "source": "Eazash/skills",
+      "sourceType": "github"
+    },
     "debug-root-cause": {
       "commit": "dd782140ab0eebd4c69c087923dab0a7d90bf395",
       "computedHash": "a9073e992e4e7dda2aa268a37868be16066bb4911e4f204addbcc6f320d237ba",
