@@ -14,6 +14,13 @@
       "source": "vercel-labs/agent-browser",
       "sourceType": "github"
     },
+    "babysit-pr": {
+      "commit": "b4260d887cf22bd26617cdf86847138577d46414",
+      "computedHash": "f2a2accd61adca30cbd828ba7690817d59ac84c02cb7a19b83729e2480a1179f",
+      "skillPath": "skills/babysit-pr/SKILL.md",
+      "source": "t3dotgg/tstack",
+      "sourceType": "github"
+    },
     "blind-spot-review": {
       "commit": "6177dc9480cba6c7ba0840887632197124aae801",
       "computedHash": "15b3b99178d3720a198d5fe187f82e48460b951cace75a6e4b582e02917a2091",
@@ -96,6 +103,13 @@
       "computedHash": "d5a97de4772ce8bd340be2870235fe94a0c97ec19cfb33f1d9459d59a9dbbd40",
       "skillPath": "skills/productivity/grilling/SKILL.md",
       "source": "mattpocock/skills",
+      "sourceType": "github"
+    },
+    "leaving-pr-comments": {
+      "commit": "b4260d887cf22bd26617cdf86847138577d46414",
+      "computedHash": "9f449a959f0ec725163fe81aba820eb31ef7fd1959e6bbdfe3a176719367b0f5",
+      "skillPath": "skills/leaving-pr-comments/SKILL.md",
+      "source": "t3dotgg/tstack",
       "sourceType": "github"
     },
     "manual-commits": {
